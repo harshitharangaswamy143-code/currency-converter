@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Currency Converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="page-wrapper">
+
+  <header>
+    <h1>Currency Converter</h1>
+    <p>Convert between major currencies instantly</p>
+  </header>
+
+  <main>
+
+    <div class="converter-card">
+
+      <div class="row">
+        <div class="input-group">
+          <label>Amount</label>
+          <input type="number" id="amount" value="1">
+        </div>
+
+        <div class="input-group">
+          <label>From</label>
+          <select id="fromCurrency"></select>
+        </div>
+
+        <div class="input-group">
+          <label>To</label>
+          <select id="toCurrency"></select>
+        </div>
+      </div>
+
+      <button id="convertBtn">Convert</button>
+
+      <div class="result" id="resultDiv"></div>
+    </div>
+
+  </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
